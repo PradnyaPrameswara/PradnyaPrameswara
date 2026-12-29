@@ -78,7 +78,7 @@
       alt="Instagram"
     />
   </a>
-  <a href="https://www.pradnyaprameswara.web.id/">
+  <a href="https://pradnya.web.id/">
     <img
       src="https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=google-chrome&logoColor=white"
       alt="Portfolio"
